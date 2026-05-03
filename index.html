@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Inventário</title>
+</head>
+<body>
+        <h1>INVENTÁRIO</h1>
+
+        <main>
+            <div class="menu">
+                <label for="item">ITEM: <input type="text" id="item" placeholder="escreva o item"></label>
+                <label for="unidade">UNIDADE: <select name="unidade" id="unidade">
+                    <option value="litros">litros</option>
+                    <option value="quilos">quilos</option>
+                    <option value="unidade">unidade</option>
+                </select></label>
+                <label for="quantidade">QUANTIDADE: <input type="number" id="quantidade" placeholder="Qt"></label>
+                <input type="button" value="ENVIAR" onclick="enviar()">
+            </div>
+        </main>
+
+        <section id="tabela">
+            <table >
+                <thead>
+                    <tr>
+                        <td>ITEM</td>
+                        <td>UN</td>
+                        <td>QT</td>
+                        <td>DATA</td>
+                    </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
